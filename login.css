@@ -1,0 +1,202 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4c1d95, #2563eb);
+}
+
+.auth-wrapper {
+    width: 100%;
+    max-width: 900px;
+    padding: 20px;
+}
+
+.auth-card {
+    display: flex;
+    min-height: 480px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* ============================
+   LEFT PANEL (gradient, diagonal)
+============================ */
+
+.auth-panel-left {
+    flex: 0 0 42%;
+    background: linear-gradient(160deg, #6d28d9, #2563eb);
+    color: white;
+    padding: 50px 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 78% 100%, 0% 100%);
+}
+
+.auth-panel-left h2 {
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.auth-panel-left p {
+    font-size: 13px;
+    line-height: 1.6;
+    opacity: 0.9;
+    margin-bottom: 28px;
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 10px 30px;
+    border: 2px solid white;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #4c1d95;
+}
+
+/* ============================
+   RIGHT PANEL (form)
+============================ */
+
+.auth-panel-right {
+    flex: 1;
+    padding: 55px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-panel-right h1 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 14px;
+    opacity: 0.55;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px 16px 13px 42px;
+    border: none;
+    background: #f1f5f9;
+    border-radius: 30px;
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.input-group input:focus {
+    outline: 2px solid #6d28d9;
+}
+
+.input-group textarea {
+    width: 100%;
+    padding: 13px 16px;
+    border: none;
+    background: #f1f5f9;
+    border-radius: 14px;
+    font-size: 14px;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+    min-height: 70px;
+    resize: vertical;
+}
+
+.input-group textarea:focus {
+    outline: 2px solid #6d28d9;
+}
+
+.input-group.no-icon input {
+    padding-left: 16px;
+}
+
+.btn-login {
+    width: 100%;
+    border: none;
+    padding: 13px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #6d28d9, #2563eb);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+.btn-login:hover {
+    opacity: 0.9;
+}
+
+.alert {
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.alert-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+}
+
+.alert-success {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #86efac;
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+
+@media (max-width: 640px) {
+    .auth-card {
+        flex-direction: column;
+    }
+
+    .auth-panel-left {
+        clip-path: none;
+        padding: 35px 25px;
+        flex: none;
+    }
+
+    .auth-panel-right {
+        padding: 35px 30px;
+    }
+}

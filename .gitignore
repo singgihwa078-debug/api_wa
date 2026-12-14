@@ -1,0 +1,13 @@
+# File konfigurasi rahasia & token API Fonnte
+config/fonnte.php
+.env
+
+# Log lokal jika ada
+logs/
+*.log
+
+# File sistem & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

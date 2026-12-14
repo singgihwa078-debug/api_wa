@@ -1,0 +1,50 @@
+:root {
+    --primary-color: #0d6efd;
+    --wa-green: #16a34a;
+    --bg-surface: #f8fafc;
+}
+
+body {
+    background-color: var(--bg-surface);
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #0f172a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar-clean {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.card-clean {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.wa-preview-box {
+    background-color: #dcfce7;
+    border: 1px solid #86efac;
+    color: #14532d;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    white-space: pre-line;
+    font-size: 0.92rem;
+    line-height: 1.55;
+}
+
+.response-code {
+    max-width: 260px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+}
